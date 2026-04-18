@@ -31,7 +31,7 @@ export default function Dashboard() {
   // Build weekly calories chart data (fill missing days with 0)
   const buildWeeklyData = () => {
     const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-    const today = new Date();
+    // const today = new Date();
     const dayMap = {};
     (stats?.weeklyCalories || []).forEach(row => {
       dayMap[row.day?.slice(0, 3)] = parseInt(row.calories);

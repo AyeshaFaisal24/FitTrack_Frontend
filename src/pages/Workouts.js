@@ -7,7 +7,7 @@ const WORKOUT_TYPES = ['Running', 'Cycling', 'Swimming', 'Weight Training', 'Yog
 const WORKOUT_ICONS = { Running: '🏃', Cycling: '🚴', Swimming: '🏊', 'Weight Training': '🏋️', Yoga: '🧘', HIIT: '⚡', Walking: '🚶', Sports: '⚽' };
 
 export default function Workouts() {
-  const { user } = useAuth();
+  // const { user } = useAuth();
   const [workouts, setWorkouts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
